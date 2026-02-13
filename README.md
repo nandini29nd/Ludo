@@ -1,6 +1,3 @@
-Bilkul 👍 — yeh plain, clean README.md version hai (without icons, without emojis).
-Direct copy karke README.md me paste kar do.
-
 Ludo Game (Web Version)
 
 A browser-based Ludo board game built using HTML, CSS and JavaScript that recreates the classic Ludo gameplay experience in digital format.
